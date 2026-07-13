@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Rider's Coffee — уютная кофейня в Астане. Капучино, латте, лимонады и чай в атмосфере equestrian-стиля.">
+  <title>Rider's Coffee — Кофейня в Астане</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#hero" class="logo" aria-label="Rider's Coffee — на главную">
+        <svg class="logo__icon" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M24 4C18 4 14 8 12 12C10 10 7 10 5 12C3 14 3 17 5 19C3 21 2 24 3 27C4 32 8 36 13 37C14 42 18 44 24 44C30 44 34 42 35 37C40 36 44 32 45 27C46 24 45 21 43 19C45 17 45 14 43 12C41 10 38 10 36 12C34 8 30 4 24 4Z" fill="#A67C52" opacity="0.15"/>
+          <path d="M32 14C34 12 36 13 37 15C38 17 37 19 35 20C36 22 36 25 34 27C33 29 31 30 28 30H20C17 30 15 29 14 27C12 25 12 22 13 20C11 19 10 17 11 15C12 13 14 12 16 14C18 11 21 9 24 9C27 9 30 11 32 14Z" stroke="#A67C52" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="20" cy="18" r="1.5" fill="#333"/>
+          <circle cx="28" cy="18" r="1.5" fill="#333"/>
+          <path d="M22 22C23 23 25 23 26 22" stroke="#333" stroke-width="1.2" stroke-linecap="round"/>
+          <path d="M16 30C14 32 13 35 14 38" stroke="#A67C52" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M32 30C34 32 35 35 34 38" stroke="#A67C52" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M24 30V36" stroke="#A67C52" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <span class="logo__text">
+          <span class="logo__name">Rider's Coffee</span>
+          <span class="logo__tagline">THE RIDERS COFFEE</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Основная навигация">
+        <ul class="nav__list">
+          <li><a href="#about" class="nav__link">О нас</a></li>
+          <li><a href="#menu" class="nav__link">Меню</a></li>
+          <li><a href="#gallery" class="nav__link">Галерея</a></li>
+          <li><a href="#contacts" class="nav__link">Контакты</a></li>
+        </ul>
+      </nav>
+
+      <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="hero__eyebrow">Кофейня · Астана</p>
+          <h1 class="hero__title">THE RIDERS<br>COFFEE</h1>
+          <p class="hero__subtitle">Уютная кофейня с характером — там, где встречаются любовь к кофе и дух свободы.</p>
+          <div class="hero__actions">
+            <a href="#menu" class="btn btn--primary">Смотреть меню</a>
+            <a href="#contacts" class="btn btn--outline">Как добраться</a>
+          </div>
+        </div>
+        <div class="hero__visual" aria-hidden="true">
+          <div class="hero__circle"></div>
+          <svg class="hero__horse" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M60 10C48 10 40 18 36 26C32 22 26 22 22 26C18 30 18 36 22 40C18 44 16 50 18 56C20 64 26 70 34 72C36 80 42 86 50 88C54 92 58 94 60 94C62 94 66 92 70 88C78 86 84 80 86 72C94 70 100 64 102 56C104 50 102 44 98 40C102 36 102 30 98 26C94 22 88 22 84 26C80 18 72 10 60 10Z" fill="#A67C52" opacity="0.12"/>
+            <path d="M78 34C82 30 86 32 88 36C90 40 88 44 84 46C86 50 86 56 82 60C80 64 76 66 70 66H50C44 66 40 64 38 60C34 56 34 50 36 46C32 44 30 40 32 36C34 32 38 30 42 34C46 28 52 24 60 24C68 24 74 28 78 34Z" stroke="#A67C52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="48" cy="42" r="3" fill="#333"/>
+            <circle cx="72" cy="42" r="3" fill="#333"/>
+            <path d="M52 52C54 55 58 55 60 52" stroke="#333" stroke-width="2" stroke-linecap="round"/>
+            <path d="M38 66C34 70 32 76 34 82" stroke="#A67C52" stroke-width="2" stroke-linecap="round"/>
+            <path d="M82 66C86 70 88 76 86 82" stroke="#A67C52" stroke-width="2" stroke-linecap="round"/>
+            <path d="M60 66V82" stroke="#A67C52" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__label">О нас</span>
+          <h2 class="section__title">Место, где кофе —<br>это настроение</h2>
+        </div>
+        <div class="about__grid">
+          <div class="about__text">
+            <p><strong>Rider's Coffee</strong> — камерная кофейня в микрорайоне Коктал, рядом с конным спортивным клубом Tulpar. Мы готовим классический капучино и латте, освежающие лимонады и ароматный ягодный чай.</p>
+            <p>Уютное пространство на ~10 мест, бесплатный Wi‑Fi, кофе с собой и бесплатная парковка — идеально для утреннего ритуала или неспешной паузы.</p>
+            <ul class="about__features">
+              <li>Кофе с собой</li>
+              <li>Wi‑Fi</li>
+              <li>Бесплатная парковка</li>
+              <li>Фоновая музыка</li>
+            </ul>
+          </div>
+          <div class="about__card">
+            <div class="about__stat">
+              <span class="about__stat-value">4.7</span>
+              <span class="about__stat-label">рейтинг на 2GIS</span>
+            </div>
+            <p class="about__note">Кофейня · Салаты · Сэндвичи · Чай и кофе с собой</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section menu" id="menu">
+      <div class="container">
+        <div class="section__header section__header--center">
+          <span class="section__label">Меню</span>
+          <h2 class="section__title">Напитки</h2>
+          <p class="section__desc">Цены указаны в тенге (₸)</p>
+        </div>
+        <div class="menu__grid">
+          <article class="menu__item">
+            <div class="menu__item-header">
+              <h3 class="menu__item-name">Капучино</h3>
+              <span class="menu__item-name-en">Cappuccino</span>
+            </div>
+            <p class="menu__item-desc">Классический эспresso с молочной пенкой</p>
+            <div class="menu__item-prices">
+              <span class="menu__price"><span>0.3 L</span> 1 150 ₸</span>
+              <span class="menu__price"><span>0.4 L</span> 1 250 ₸</span>
+            </div>
+          </article>
+
+          <article class="menu__item">
+            <div class="menu__item-header">
+              <h3 class="menu__item-name">Латте</h3>
+              <span class="menu__item-name-en">Latte</span>
+            </div>
+            <p class="menu__item-desc">Нежный кофе с большим количеством молока</p>
+            <div class="menu__item-prices">
+              <span class="menu__price"><span>0.3 L</span> 1 150 ₸</span>
+              <span class="menu__price"><span>0.4 L</span> 1 250 ₸</span>
+            </div>
+          </article>
+
+          <article class="menu__item">
+            <div class="menu__item-header">
+              <h3 class="menu__item-name">Манго-маракуя</h3>
+              <span class="menu__item-name-en">Mango-Passion Fruit</span>
+            </div>
+            <p class="menu__item-desc">Освежающий лимонад с тропическими нотами</p>
+            <div class="menu__item-prices">
+              <span class="menu__price menu__price--single">1 250 ₸</span>
+            </div>
+          </article>
+
+          <article class="menu__item">
+            <div class="menu__item-header">
+              <h3 class="menu__item-name">Ягодный</h3>
+              <span class="menu__item-name-en">Berry Tea</span>
+            </div>
+            <p class="menu__item-desc">Ароматный чай с ягодным вкусом</p>
+            <div class="menu__item-prices">
+              <span class="menu__price menu__price--single">1 050 ₸</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section gallery" id="gallery">
+      <div class="container">
+        <div class="section__header section__header--center">
+          <span class="section__label">Галерея</span>
+          <h2 class="section__title">Атмосфера</h2>
+        </div>
+        <div class="gallery__grid">
+          <div class="gallery__item gallery__item--1"><span>Интерьер</span></div>
+          <div class="gallery__item gallery__item--2"><span>Кофе</span></div>
+          <div class="gallery__item gallery__item--3"><span>Напитки</span></div>
+          <div class="gallery__item gallery__item--4"><span>Уют</span></div>
+          <div class="gallery__item gallery__item--5"><span>Детали</span></div>
+          <div class="gallery__item gallery__item--6"><span>Rider's</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contacts" id="contacts">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__label">Контакты</span>
+          <h2 class="section__title">Ждём вас</h2>
+        </div>
+        <div class="contacts__grid">
+          <div class="contacts__info">
+            <div class="contacts__item">
+              <span class="contacts__label">Адрес</span>
+              <p class="contacts__value">ул. Енлик-Кебек, 22<br>мкр. Коктал, Астана</p>
+              <a href="https://go.2gis.com/4tBBs" class="contacts__link" target="_blank" rel="noopener noreferrer">Открыть в 2GIS →</a>
+            </div>
+
+            <div class="contacts__item">
+              <span class="contacts__label">Телефон</span>
+              <p class="contacts__value">
+                <a href="tel:+77477808984">+7 (747) 780-89-84</a>
+              </p>
+            </div>
+
+            <div class="contacts__item">
+              <span class="contacts__label">Часы работы</span>
+              <p class="contacts__value">Вт–Вс: 08:30 – 20:00</p>
+              <p class="contacts__note">Уточняйте актуальный график — заведение может быть временно закрыто</p>
+            </div>
+
+            <div class="contacts__item">
+              <span class="contacts__label">Соцсети</span>
+              <p class="contacts__value">
+                <a href="https://www.instagram.com/the_riders_coffee" class="contacts__link" target="_blank" rel="noopener noreferrer">Instagram @the_riders_coffee</a>
+              </p>
+            </div>
+
+            <a href="https://wa.me/77477808984?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%83%D0%B7%D0%BD%D0%B0%D1%82%D1%8C%20%D0%BE%20Rider%27s%20Coffee" class="btn btn--whatsapp contacts__whatsapp" target="_blank" rel="noopener noreferrer">
+              Написать в WhatsApp
+            </a>
+          </div>
+
+          <div class="contacts__map">
+            <iframe
+              title="Rider's Coffee на карте — ул. Енлик-Кебек, 22, Астана"
+              src="https://widgets.2gis.com/widget?type=firmsonmap&amp;options=%7B%22pos%22%3A%7B%22lat%22%3A51.175421%2C%22lon%22%3A71.345952%2C%22zoom%22%3A16%7D%2C%22opt%22%3A%7B%22city%22%3A%22astana%22%7D%7D"
+              width="100%"
+              height="100%"
+              frameborder="0"
+              loading="lazy"
+              allowfullscreen>
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__brand">Rider's Coffee</p>
+      <p class="footer__copy">&copy; 2026 Rider's Coffee · Астана</p>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/77477808984?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%83%D0%B7%D0%BD%D0%B0%D1%82%D1%8C%20%D0%BE%20Rider%27s%20Coffee"
+     class="whatsapp-float"
+     target="_blank"
+     rel="noopener noreferrer"
+     aria-label="Написать в WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.881 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
